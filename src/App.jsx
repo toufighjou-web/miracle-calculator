@@ -28,10 +28,10 @@ var LOGO_B64 = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBzdGFuZGFsb2
 var _today = new Date();
 var _dateStr = _today.toLocaleDateString("en-CA", { month: "long", day: "numeric", year: "numeric" });
 var LR = {
-  variable5:     3.65,
+  variable5:     3.9,
   fixed5insured: 4.39,
   fixed5conv:    4.64,
-  fixed3:        4.34,
+  fixed3:        4.49,
   prime:         4.7,
   stressFloor:   6.64,
   bPremium:      1.00,
