@@ -32,7 +32,7 @@ var LR = {
   fixed5insured: 4.39,
   fixed5conv:    4.64,
   fixed3:        4.49,
-  prime:         4.7,
+  prime:         4.95,
   stressFloor:   6.64,
   bPremium:      1.00,
   asOf:          _dateStr,
